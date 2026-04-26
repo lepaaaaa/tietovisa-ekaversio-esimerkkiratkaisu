@@ -5,11 +5,13 @@ Ohjelmassa käyttäjä vastaa kolmeen kysymykseen, saa oikeista vastauksista pis
 
 Ratkaisussa harjoitellaan erityisesti:
 
-muuttujia
-tulostamista
-käyttäjän syötettä
-if-rakenteita
-while-silmukkaa
-ohjelman loogista etenemistä
+<ul>
+  <li>muuttujia</li>
+  <li>tulostamista</li>
+  <li>käyttäjän syötettä</li>
+  <li>if-rakenteita</li>
+  <li>while-silmukkaa</li>
+  <li>ohjelman loogista etenemistä</li>
+</ul>
 
-Ohjelma vastaa rakenteeltaan Scratch-versiota, mutta on toteutettu Python-kielellä tekstipohjaisena sovelluksena.
+Ohjelma vastaa rakenteeltaan Scratch-versiota, mutta on toteutettu Python-kielellä tekstipohjaisena komentorivisovelluksena.
